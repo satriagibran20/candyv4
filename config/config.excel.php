@@ -1,0 +1,7 @@
+<?php 
+		$excel="VPSBATMAN16_18c6aa774e7df37fd85310ee8d7cbef1";
+		$kode ="bDdXV1NOVTQ3SEZMSzh5LzBuWkgyYVp1UkVnRVFqR21FNUdPcW9ZeDFNNGNBMWY3VFIwbHIrRm85Zll2QzF2WQ==";
+		$proses="eTQ2WlJQZDNVYnRlS0plTHgycld5UT09";
+		$versi="CANDY REDISH 2.0";
+
+	?>
